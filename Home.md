@@ -2,7 +2,7 @@
 Implementation of FDA Food Supplier Verification Program on Blockchain Composer
 
 ## Short Description
-In this journey, we capture regulatory the compliance logic for Food Supplier Verification Program in a smart contract deployed on a business network.
+In this journey, we capture the regulatory compliance logic for the Food Supplier Verification Program in a smart contract deployed on a business network.
 
 ## Offering Type
 - Emerging Technologies
