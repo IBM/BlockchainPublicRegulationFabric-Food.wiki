@@ -11,7 +11,6 @@ In this journey, we capture regulatory the compliance logic for Food Supplier Ve
 
 Initially, the supplier will transfer the food products to an importer who verifies the supplier, country, and food type all match with the correct identifiers. At the port of entry, the supplier is again checked against a list of known suppliers in a database (managed by the regulator). If the supplier is of type exempt, then transfer the products to the retailer. If the supplier is of type non-exempt, the products are then checked against a list of known food products in the database (managed by the regulator). If the food is an exempt product, then transfer it to the retailer. If the food is a non-exempt product, the importer must conduct the hazard analysis (either independently, or using a third-party). The supplier provides the hazard analysis report to the regulator. The regulator reviews compliance attestation and transfers the products to the retailer.
 
-
 ## Authors
 - Ishan Gulhane
 
@@ -22,7 +21,7 @@ Initially, the supplier will transfer the food products to an importer who verif
 - Adding shortly
 
 ## Flow
-![](https://raw.githubusercontent.com/wiki/IBM/BlockchainPublicRegulationFabric-Food/images/archi.png)
+![](/images/archi.png)
 
 - Install Hyperledger Composer development tools
 - Configure and start Hyperledger Fabric network
