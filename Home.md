@@ -21,8 +21,7 @@ Initially, the supplier will transfer the food products to an importer who verif
 - Adding shortly
 
 ## Flow
-![](/images/archi.png)
-
+![Architecture Diagram](https://github.com/IBM/BlockchainPublicRegulationFabric-Food/blob/master/images/archi.png)
 - Install Hyperledger Composer development tools
 - Configure and start Hyperledger Fabric network
 - Generate the Business Network Archive file
