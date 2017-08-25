@@ -38,7 +38,14 @@ Initially, the supplier will transfer the food products to an importer who verif
 - Cloud
 
 ## Blog post
-- Adding shortly
+- As the first enterprise distributed business networks begin to emerge, organizations are seeking to leverage these same networks to ease the burden of regulatory compliance. Regulator participation in business networks can help to automate the sharing of relevant transaction data. Any platform for building these networks must support the ability for compliant to be modeled and automated.
+
+Hyperledger Composer enables developers with little to no blockchain experience to easily model a specific use-case, application, or network in a matter of hours. The “[ENTER JOURNEY TITLE HERE]” provides a walkthrough for how a developer can use Hyperledger Composer to model a specific regulatory requirement for a distributed business network.
+
+This journey creates a model for automating the compliance required when importing food from other countries. As part of the Food Safety Modernization Act, importers are required to attest to the conduct of a hazard analysis on food from suppliers that is not deemed exempt. This process was modeled in Composer through the review of the Federal Register specification, and outlines the minimum number of participants involved in the transaction. The application automates the process of verifying supplier and food type information against a list of exempt organizations and items, removing the need for a costly and timely process of verification at the port of entry.
+
+The demo demonstrates Hyperledger Composer’s ability to quickly model the assets, transactions, and participants involved in a business network. 
+
 
 ## Related links
 - https://medium.com/@CazChurchUk/integrate-your-blockchain-with-anything-using-hyperledger-composer-and-nodered-4226676f7e54
