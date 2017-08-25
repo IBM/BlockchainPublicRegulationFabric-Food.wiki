@@ -1,5 +1,5 @@
 ## Short Name
-Implementation of FDA Food Supplier Verification Program on Blockchain Composer
+Implementation of FDA Food Supplier Verification Program on Hyperledger Composer
 
 ## Short Description
 In this journey, we capture the regulatory compliance logic for the Food Supplier Verification Program in a smart contract deployed on a business network.
@@ -19,6 +19,9 @@ Initially, the supplier will transfer the food products to an importer who verif
 
 ## Demo
 - Adding shortly
+
+## Overview
+This Hyperledger Composer journey shows how to model Food Supplier Verification regulatory requirement for a distributed business network. A business network definition consists of model(.cto), script(.js) and ACL(.acl) files packaged and exported as an archive(.bna file). The archive file is then deployed to a Hyperledger Fabric network. The model files define the network participants, assets, and transactions. Script files present in lib directory implements the transactions. permissions.acl file defines the network permissions for participants. 
 
 ## Flow
 ![Architecture Diagram](https://github.com/IBM/BlockchainPublicRegulationFabric-Food/blob/master/images/archi.png)
@@ -40,9 +43,9 @@ Initially, the supplier will transfer the food products to an importer who verif
 ## Blog post
 As the first enterprise distributed business networks begin to emerge, organizations are seeking to leverage these same networks to ease the burden of regulatory compliance. Regulator participation in business networks can help to automate the sharing of relevant transaction data. Any platform for building these networks must support the ability for compliant to be modeled and automated.
 
-Hyperledger Composer enables developers with little to no blockchain experience to easily model a specific use-case, application, or network in a matter of hours. The “[ENTER JOURNEY TITLE HERE]” provides a walkthrough for how a developer can use Hyperledger Composer to model a specific regulatory requirement for a distributed business network.
+Hyperledger Composer enables developers with little to no blockchain experience to easily model a specific use-case, application, or network in a matter of hours. The “FDA Food Supplier Verification Program on Hyperledger Composer” provides a walkthrough for how a developer can use Hyperledger Composer to model a specific regulatory requirement for a distributed business network.
 
-This journey creates a model for automating the compliance required when importing food from other countries. As part of the Food Safety Modernization Act, importers are required to attest to the conduct of a hazard analysis on food from suppliers that is not deemed exempt. This process was modeled in Composer through the review of the Federal Register specification, and outlines the minimum number of participants involved in the transaction. The application automates the process of verifying supplier and food type information against a list of exempt organizations and items, removing the need for a costly and timely process of verification at the port of entry.
+This journey creates a model for automating the compliance required when importing food from other countries. As part of the Food Safety Modernization Act, importers are required to attest to the conduct of a hazard analysis on food from suppliers that are not deemed exempt. This process was modeled in Composer through the review of the Federal Register specification and outlines the minimum number of participants involved in the transaction. The application automates the process of verifying supplier and food type information against a list of exempt organizations and items, removing the need for a costly and timely process of verification at the port of entry.
 
 The demo demonstrates Hyperledger Composer’s ability to quickly model the assets, transactions, and participants involved in a business network. 
 
