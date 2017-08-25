@@ -38,7 +38,7 @@ Initially, the supplier will transfer the food products to an importer who verif
 - Cloud
 
 ## Blog post
-- As the first enterprise distributed business networks begin to emerge, organizations are seeking to leverage these same networks to ease the burden of regulatory compliance. Regulator participation in business networks can help to automate the sharing of relevant transaction data. Any platform for building these networks must support the ability for compliant to be modeled and automated.
+As the first enterprise distributed business networks begin to emerge, organizations are seeking to leverage these same networks to ease the burden of regulatory compliance. Regulator participation in business networks can help to automate the sharing of relevant transaction data. Any platform for building these networks must support the ability for compliant to be modeled and automated.
 
 Hyperledger Composer enables developers with little to no blockchain experience to easily model a specific use-case, application, or network in a matter of hours. The “[ENTER JOURNEY TITLE HERE]” provides a walkthrough for how a developer can use Hyperledger Composer to model a specific regulatory requirement for a distributed business network.
 
