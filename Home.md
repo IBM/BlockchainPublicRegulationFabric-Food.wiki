@@ -18,7 +18,7 @@ Initially, the supplier will transfer the food products to an importer who verif
 - https://github.com/IBM/BlockchainPublicRegulationFabric-Food.git
 
 ## Demo
-- Adding shortly
+- https://youtu.be/41hPy4g9rdE
 
 ## Overview
 This Hyperledger Composer journey shows how to model Food Supplier Verification regulatory requirement for a distributed business network. A business network definition consists of model(.cto), script(.js) and ACL(.acl) files packaged and exported as an archive(.bna file). The archive file is then deployed to a Hyperledger Fabric network. The model files define the network participants, assets, and transactions. Script files present in lib directory implements the transactions. permissions.acl file defines the network permissions for participants. 
